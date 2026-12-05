@@ -1,0 +1,2239 @@
+{
+  "summary": {
+    "startedAt": "2026-12-05T23:29:03.918Z",
+    "finishedAt": "2026-12-05T23:54:04.575Z",
+    "checks": 153,
+    "high": 0,
+    "medium": 0,
+    "low": 10,
+    "newHigh": 0,
+    "newMedium": 0,
+    "firstRun": false,
+    "runId": "47582611096",
+    "only": null
+  },
+  "results": [
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "home__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__iphone-14-hoch__top.png",
+        "diff": "shots/home__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.026892696560943008
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "home__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__iphone-14-quer__top.png",
+        "diff": "shots/home__iphone-14-quer__diff.png"
+      },
+      "diff": 0.21516283874103778
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "home__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__surface-duo-quer__top.png",
+        "diff": "shots/home__surface-duo-quer__diff.png"
+      },
+      "diff": 0.0946835624798076
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "home__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__android-quer__top.png",
+        "diff": "shots/home__android-quer__diff.png"
+      },
+      "diff": 0.18593559340018037
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "home__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__android-hoch__top.png",
+        "diff": "shots/home__android-hoch__diff.png"
+      },
+      "diff": 0.0901718924080853
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "home__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__ipad-hoch__top.png",
+        "diff": "shots/home__ipad-hoch__diff.png"
+      },
+      "diff": 0.028980255126953125
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "home__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__ipad-quer__top.png",
+        "diff": "shots/home__ipad-quer__diff.png"
+      },
+      "diff": 0.20287068684895834
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "home__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__laptop__top.png",
+        "diff": "shots/home__laptop__diff.png"
+      },
+      "diff": 0.097078125
+    },
+    {
+      "page": "Home",
+      "url": "https://www.alkosto.com/",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "home__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/home__desktop__top.png",
+        "diff": "shots/home__desktop__diff.png"
+      },
+      "diff": 0.08587962962962963
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "ofertas__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__iphone-14-hoch__top.png",
+        "diff": "shots/ofertas__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.02767043383157127
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "ofertas__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__iphone-14-quer__top.png",
+        "diff": "shots/ofertas__iphone-14-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "ofertas__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__surface-duo-quer__top.png",
+        "diff": "shots/ofertas__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "ofertas__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__android-quer__top.png",
+        "diff": "shots/ofertas__android-quer__diff.png"
+      },
+      "diff": 0.012074911135869277
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "ofertas__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__android-hoch__top.png",
+        "diff": "shots/ofertas__android-hoch__diff.png"
+      },
+      "diff": 0.025380656798769167
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "ofertas__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__ipad-hoch__top.png",
+        "diff": "shots/ofertas__ipad-hoch__diff.png"
+      },
+      "diff": 0.09929148356119792
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "ofertas__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__ipad-quer__top.png",
+        "diff": "shots/ofertas__ipad-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "ofertas__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__laptop__top.png",
+        "diff": "shots/ofertas__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas",
+      "url": "https://www.alkosto.com/ofertas/c/ofertas",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "ofertas__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas__desktop__top.png",
+        "diff": "shots/ofertas__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "black-days__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__iphone-14-hoch__top.png",
+        "diff": "shots/black-days__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.0024881516587677726
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "black-days__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__iphone-14-quer__top.png",
+        "diff": "shots/black-days__iphone-14-quer__diff.png"
+      },
+      "diff": 0.010766800340260056
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "black-days__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__surface-duo-quer__top.png",
+        "diff": "shots/black-days__surface-duo-quer__diff.png"
+      },
+      "diff": 0.00017410345694080482
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "black-days__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__android-quer__top.png",
+        "diff": "shots/black-days__android-quer__diff.png"
+      },
+      "diff": 0.00002917926680460502
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "black-days__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__android-hoch__top.png",
+        "diff": "shots/black-days__android-hoch__diff.png"
+      },
+      "diff": 0.00025730808000424426
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "black-days__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__ipad-hoch__top.png",
+        "diff": "shots/black-days__ipad-hoch__diff.png"
+      },
+      "diff": 0.00091552734375
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "black-days__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__ipad-quer__top.png",
+        "diff": "shots/black-days__ipad-quer__diff.png"
+      },
+      "diff": 0.005124409993489583
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "black-days__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__laptop__top.png",
+        "diff": "shots/black-days__laptop__diff.png"
+      },
+      "diff": 0.000171875
+    },
+    {
+      "page": "Black Days",
+      "url": "https://www.alkosto.com/temporadas/blackdays/c/blackdays",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "black-days__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/black-days__desktop__top.png",
+        "diff": "shots/black-days__desktop__diff.png"
+      },
+      "diff": 0.00013580246913580247
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "ofertas-tarjeta-alkosto__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__iphone-14-hoch__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.002731194555839106
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "ofertas-tarjeta-alkosto__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__iphone-14-quer__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__iphone-14-quer__diff.png"
+      },
+      "diff": 0.004098310851865354
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "ofertas-tarjeta-alkosto__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__surface-duo-quer__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "ofertas-tarjeta-alkosto__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__android-quer__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "ofertas-tarjeta-alkosto__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__android-hoch__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__android-hoch__diff.png"
+      },
+      "diff": 0.00019894954639503422
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "ofertas-tarjeta-alkosto__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__ipad-hoch__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__ipad-hoch__diff.png"
+      },
+      "diff": 0.0028559366861979165
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "ofertas-tarjeta-alkosto__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__ipad-quer__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__ipad-quer__diff.png"
+      },
+      "diff": 0.0017534891764322917
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "ofertas-tarjeta-alkosto__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__laptop__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__laptop__diff.png"
+      },
+      "diff": 0.0000947265625
+    },
+    {
+      "page": "Ofertas Tarjeta Alkosto",
+      "url": "https://www.alkosto.com/ofertas-medios-pago/ofertas-tarjeta-alkosto/c/ofertas-tarjeta-alkosto",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "ofertas-tarjeta-alkosto__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/ofertas-tarjeta-alkosto__desktop__top.png",
+        "diff": "shots/ofertas-tarjeta-alkosto__desktop__diff.png"
+      },
+      "diff": 0.00007484567901234568
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "plp-smartphones__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__iphone-14-hoch__top.png",
+        "diff": "shots/plp-smartphones__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.13868331510511606
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "plp-smartphones__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__iphone-14-quer__top.png",
+        "diff": "shots/plp-smartphones__iphone-14-quer__diff.png"
+      },
+      "diff": 0.03944586219467736
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "plp-smartphones__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__surface-duo-quer__top.png",
+        "diff": "shots/plp-smartphones__surface-duo-quer__diff.png"
+      },
+      "diff": 0.08851994112790322
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "plp-smartphones__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__android-quer__top.png",
+        "diff": "shots/plp-smartphones__android-quer__diff.png"
+      },
+      "diff": 0.01959520398960157
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "plp-smartphones__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__android-hoch__top.png",
+        "diff": "shots/plp-smartphones__android-hoch__diff.png"
+      },
+      "diff": 0.13054803968380285
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "plp-smartphones__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__ipad-hoch__top.png",
+        "diff": "shots/plp-smartphones__ipad-hoch__diff.png"
+      },
+      "diff": 0.047353108723958336
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "plp-smartphones__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__ipad-quer__top.png",
+        "diff": "shots/plp-smartphones__ipad-quer__diff.png"
+      },
+      "diff": 0.0908063252766927
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "plp-smartphones__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__laptop__top.png",
+        "diff": "shots/plp-smartphones__laptop__diff.png"
+      },
+      "diff": 0.075796875
+    },
+    {
+      "page": "PLP Smartphones",
+      "url": "https://www.alkosto.com/celulares/smartphones/c/BI_101_ALKOS",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "plp-smartphones__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smartphones__desktop__top.png",
+        "diff": "shots/plp-smartphones__desktop__diff.png"
+      },
+      "diff": 0.10732561728395061
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "plp-smart-tv__iphone-14-hoch",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "visual-diff",
+          "label": "Bildvergleich",
+          "message": "34% des oberen Bildschirms anders als beim letzten Lauf",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/plp-smart-tv__iphone-14-hoch__top.png",
+        "diff": "shots/plp-smart-tv__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.34032993073277434
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "plp-smart-tv__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__iphone-14-quer__top.png",
+        "diff": "shots/plp-smart-tv__iphone-14-quer__diff.png"
+      },
+      "diff": 0.1113683315105116
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "plp-smart-tv__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__surface-duo-quer__top.png",
+        "diff": "shots/plp-smart-tv__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "plp-smart-tv__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__android-quer__top.png",
+        "diff": "shots/plp-smart-tv__android-quer__diff.png"
+      },
+      "diff": 0.1331264258050825
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "plp-smart-tv__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__android-hoch__top.png",
+        "diff": "shots/plp-smart-tv__android-hoch__diff.png"
+      },
+      "diff": 0.006451270624436309
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "plp-smart-tv__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__ipad-hoch__top.png",
+        "diff": "shots/plp-smart-tv__ipad-hoch__diff.png"
+      },
+      "diff": 0.08987045288085938
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "plp-smart-tv__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__ipad-quer__top.png",
+        "diff": "shots/plp-smart-tv__ipad-quer__diff.png"
+      },
+      "diff": 0.17461268107096353
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "plp-smart-tv__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__laptop__top.png",
+        "diff": "shots/plp-smart-tv__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Smart TV",
+      "url": "https://www.alkosto.com/tv/smart-tv/c/BI_120_ALKOS",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "plp-smart-tv__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-smart-tv__desktop__top.png",
+        "diff": "shots/plp-smart-tv__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "plp-pequen-os-electro__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__iphone-14-hoch__top.png",
+        "diff": "shots/plp-pequen-os-electro__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "plp-pequen-os-electro__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__iphone-14-quer__top.png",
+        "diff": "shots/plp-pequen-os-electro__iphone-14-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "plp-pequen-os-electro__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__surface-duo-quer__top.png",
+        "diff": "shots/plp-pequen-os-electro__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "plp-pequen-os-electro__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__android-quer__top.png",
+        "diff": "shots/plp-pequen-os-electro__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "plp-pequen-os-electro__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__android-hoch__top.png",
+        "diff": "shots/plp-pequen-os-electro__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "plp-pequen-os-electro__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__ipad-hoch__top.png",
+        "diff": "shots/plp-pequen-os-electro__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "plp-pequen-os-electro__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__ipad-quer__top.png",
+        "diff": "shots/plp-pequen-os-electro__ipad-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "plp-pequen-os-electro__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__laptop__top.png",
+        "diff": "shots/plp-pequen-os-electro__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Pequeños electro",
+      "url": "https://www.alkosto.com/electrodomesticos/pequenos-electrodomesticos/c/BI_150_ALKOS",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "plp-pequen-os-electro__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-pequen-os-electro__desktop__top.png",
+        "diff": "shots/plp-pequen-os-electro__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "plp-neveras__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__iphone-14-hoch__top.png",
+        "diff": "shots/plp-neveras__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "plp-neveras__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__iphone-14-quer__top.png",
+        "diff": "shots/plp-neveras__iphone-14-quer__diff.png"
+      },
+      "diff": 0.010766800340260056
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "plp-neveras__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__surface-duo-quer__top.png",
+        "diff": "shots/plp-neveras__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "plp-neveras__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__android-quer__top.png",
+        "diff": "shots/plp-neveras__android-quer__diff.png"
+      },
+      "diff": 0.015109554883548199
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "plp-neveras__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__android-hoch__top.png",
+        "diff": "shots/plp-neveras__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "plp-neveras__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__ipad-hoch__top.png",
+        "diff": "shots/plp-neveras__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "plp-neveras__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__ipad-quer__top.png",
+        "diff": "shots/plp-neveras__ipad-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "plp-neveras__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__laptop__top.png",
+        "diff": "shots/plp-neveras__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PLP Neveras",
+      "url": "https://www.alkosto.com/electrodomesticos/refrigeracion/neveras/c/BI_0583_ALKOS",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "plp-neveras__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-neveras__desktop__top.png",
+        "diff": "shots/plp-neveras__desktop__diff.png"
+      },
+      "diff": 0.01668827160493827
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "plp-porta-tiles__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__iphone-14-hoch__top.png",
+        "diff": "shots/plp-porta-tiles__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.038461538461538464
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "plp-porta-tiles__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__iphone-14-quer__top.png",
+        "diff": "shots/plp-porta-tiles__iphone-14-quer__diff.png"
+      },
+      "diff": 0.04295175598493134
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "plp-porta-tiles__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__surface-duo-quer__top.png",
+        "diff": "shots/plp-porta-tiles__surface-duo-quer__diff.png"
+      },
+      "diff": 0.04993179452202319
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "plp-porta-tiles__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__android-quer__top.png",
+        "diff": "shots/plp-porta-tiles__android-quer__diff.png"
+      },
+      "diff": 0.06017825879356995
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "plp-porta-tiles__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__android-hoch__top.png",
+        "diff": "shots/plp-porta-tiles__android-hoch__diff.png"
+      },
+      "diff": 0.06693458538914532
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "plp-porta-tiles__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__ipad-hoch__top.png",
+        "diff": "shots/plp-porta-tiles__ipad-hoch__diff.png"
+      },
+      "diff": 0.03302001953125
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "plp-porta-tiles__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__ipad-quer__top.png",
+        "diff": "shots/plp-porta-tiles__ipad-quer__diff.png"
+      },
+      "diff": 0.069305419921875
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "plp-porta-tiles__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__laptop__top.png",
+        "diff": "shots/plp-porta-tiles__laptop__diff.png"
+      },
+      "diff": 0.0476181640625
+    },
+    {
+      "page": "PLP Portátiles",
+      "url": "https://www.alkosto.com/computadores-tablet/computadores-portatiles/c/BI_104_ALKOS",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "plp-porta-tiles__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/plp-porta-tiles__desktop__top.png",
+        "diff": "shots/plp-porta-tiles__desktop__diff.png"
+      },
+      "diff": 0.03542592592592592
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-olla-hamilton-beach__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.006559120184712602
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-olla-hamilton-beach__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__iphone-14-quer__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__iphone-14-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-olla-hamilton-beach__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__surface-duo-quer__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-olla-hamilton-beach__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__android-quer__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-olla-hamilton-beach__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__android-hoch__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-olla-hamilton-beach__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__ipad-hoch__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-olla-hamilton-beach__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__ipad-quer__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__ipad-quer__diff.png"
+      },
+      "diff": 0.00396728515625
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-olla-hamilton-beach__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__laptop__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Olla Hamilton Beach",
+      "url": "https://www.alkosto.com/olla-multifuncional-compacta-hamilton-beach-14-litros/p/040094375240",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-olla-hamilton-beach__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-olla-hamilton-beach__desktop__top.png",
+        "diff": "shots/pdp-olla-hamilton-beach__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-honor-play-20__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-honor-play-20__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.006559120184712602
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-honor-play-20__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__iphone-14-quer__top.png",
+        "diff": "shots/pdp-honor-play-20__iphone-14-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-honor-play-20__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__surface-duo-quer__top.png",
+        "diff": "shots/pdp-honor-play-20__surface-duo-quer__diff.png"
+      },
+      "diff": 0.007280037333524787
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-honor-play-20__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__android-quer__top.png",
+        "diff": "shots/pdp-honor-play-20__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-honor-play-20__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__android-hoch__top.png",
+        "diff": "shots/pdp-honor-play-20__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-honor-play-20__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__ipad-hoch__top.png",
+        "diff": "shots/pdp-honor-play-20__ipad-hoch__diff.png"
+      },
+      "diff": 0.0027720133463541665
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-honor-play-20__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__ipad-quer__top.png",
+        "diff": "shots/pdp-honor-play-20__ipad-quer__diff.png"
+      },
+      "diff": 0.004486083984375
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-honor-play-20__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__laptop__top.png",
+        "diff": "shots/pdp-honor-play-20__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Honor Play 20",
+      "url": "https://www.alkosto.com/celular-honor-play-20-128gb-4g-azul/p/6942785109339",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-honor-play-20__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-honor-play-20__desktop__top.png",
+        "diff": "shots/pdp-honor-play-20__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-tv-tcl-55-c6k__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-tv-tcl-55-c6k__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__iphone-14-quer__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__iphone-14-quer__diff.png"
+      },
+      "diff": 0.009287276704338316
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-tv-tcl-55-c6k__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__surface-duo-quer__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-tv-tcl-55-c6k__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__android-quer__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-tv-tcl-55-c6k__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__android-hoch__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-tv-tcl-55-c6k__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__ipad-hoch__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__ipad-hoch__diff.png"
+      },
+      "diff": 0.0027720133463541665
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-tv-tcl-55-c6k__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__ipad-quer__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__ipad-quer__diff.png"
+      },
+      "diff": 0.005238850911458333
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-tv-tcl-55-c6k__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__laptop__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP TV TCL 55 C6K",
+      "url": "https://www.alkosto.com/tv-tcl-55-pulgadas-139-cm-55c6k-4k-uhd-qd-mini-led-smart/p/6921732845438",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-tv-tcl-55-c6k__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-tv-tcl-55-c6k__desktop__top.png",
+        "diff": "shots/pdp-tv-tcl-55-c6k__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-gta-vi-voucher__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.007825981285696925
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-gta-vi-voucher__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__iphone-14-quer__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__iphone-14-quer__diff.png"
+      },
+      "diff": 0.004824401506865962
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-gta-vi-voucher__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__surface-duo-quer__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-gta-vi-voucher__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__android-quer__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-gta-vi-voucher__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__android-hoch__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-gta-vi-voucher__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__ipad-hoch__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__ipad-hoch__diff.png"
+      },
+      "diff": 0.0030161539713541665
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-gta-vi-voucher__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__ipad-quer__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__ipad-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-gta-vi-voucher__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__laptop__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP GTA VI Voucher",
+      "url": "https://www.alkosto.com/juego-ps5-grand-theft-auto-vi-gta-6-voucher/p/710425676314",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-gta-vi-voucher__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-gta-vi-voucher__desktop__top.png",
+        "diff": "shots/pdp-gta-vi-voucher__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-redmi-note-17-pro__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-redmi-note-17-pro__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__iphone-14-quer__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__iphone-14-quer__diff.png"
+      },
+      "diff": 0.010766800340260056
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-redmi-note-17-pro__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__surface-duo-quer__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-redmi-note-17-pro__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__android-quer__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-redmi-note-17-pro__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__android-hoch__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-redmi-note-17-pro__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__ipad-hoch__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-redmi-note-17-pro__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__ipad-quer__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__ipad-quer__diff.png"
+      },
+      "diff": 0.004486083984375
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-redmi-note-17-pro__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__laptop__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Redmi Note 17 Pro",
+      "url": "https://www.alkosto.com/celular-redmi-note-17-pro-256gb-5g-azul-ram-6gb-bateria/p/6939093010549",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-redmi-note-17-pro__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-redmi-note-17-pro__desktop__top.png",
+        "diff": "shots/pdp-redmi-note-17-pro__desktop__diff.png"
+      },
+      "diff": 0.0019675925925925924
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-asus-tuf-f16__iphone-14-hoch",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-asus-tuf-f16__iphone-14-quer",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__iphone-14-quer__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__iphone-14-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-asus-tuf-f16__surface-duo-quer",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__surface-duo-quer__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__surface-duo-quer__diff.png"
+      },
+      "diff": 0.008256452597192807
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-asus-tuf-f16__android-quer",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__android-quer__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-asus-tuf-f16__android-hoch",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__android-hoch__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__android-hoch__diff.png"
+      },
+      "diff": 0.006419438697013104
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-asus-tuf-f16__ipad-hoch",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__ipad-hoch__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-asus-tuf-f16__ipad-quer",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__ipad-quer__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__ipad-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-asus-tuf-f16__laptop",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__laptop__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__laptop__diff.png"
+      },
+      "diff": 0.0043330078125
+    },
+    {
+      "page": "PDP Asus TUF F16",
+      "url": "https://www.alkosto.com/computador-portatil-gamer-asus-tuf-f16-fx607vjr-intel-core/p/4711636623834",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-asus-tuf-f16__desktop",
+      "issues": [
+        {
+          "severity": "low",
+          "type": "sold-out",
+          "label": "Produkt",
+          "message": "Produkt ausverkauft – Preis/CTA nicht geprüft (PDP in config.js tauschen)",
+          "isNew": false
+        }
+      ],
+      "shots": {
+        "top": "shots/pdp-asus-tuf-f16__desktop__top.png",
+        "diff": "shots/pdp-asus-tuf-f16__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-neveco-n-electrolux__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__iphone-14-hoch__diff.png"
+      },
+      "diff": 0.006559120184712602
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-neveco-n-electrolux__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__iphone-14-quer__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__iphone-14-quer__diff.png"
+      },
+      "diff": 0.012045813586097947
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-neveco-n-electrolux__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__surface-duo-quer__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-neveco-n-electrolux__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__android-quer__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-neveco-n-electrolux__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__android-hoch__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-neveco-n-electrolux__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__ipad-hoch__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__ipad-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-neveco-n-electrolux__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__ipad-quer__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__ipad-quer__diff.png"
+      },
+      "diff": 0.004486083984375
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-neveco-n-electrolux__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__laptop__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevecón Electrolux",
+      "url": "https://www.alkosto.com/nevecon-electrolux-side-by-side-423-litros-ers45f3c5eb/p/7909569483831",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-neveco-n-electrolux__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-neveco-n-electrolux__desktop__top.png",
+        "diff": "shots/pdp-neveco-n-electrolux__desktop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "iPhone 14 hoch",
+      "size": "390×844",
+      "engine": "webkit",
+      "key": "pdp-nevera-mabe-394l__iphone-14-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__iphone-14-hoch__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__iphone-14-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "iPhone 14 quer",
+      "size": "844×390",
+      "engine": "webkit",
+      "key": "pdp-nevera-mabe-394l__iphone-14-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__iphone-14-quer__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__iphone-14-quer__diff.png"
+      },
+      "diff": 0.010766800340260056
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "Surface Duo quer",
+      "size": "890×626",
+      "engine": "chromium",
+      "key": "pdp-nevera-mabe-394l__surface-duo-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__surface-duo-quer__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__surface-duo-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "Android quer",
+      "size": "915×412",
+      "engine": "chromium",
+      "key": "pdp-nevera-mabe-394l__android-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__android-quer__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__android-quer__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "Android hoch",
+      "size": "412×915",
+      "engine": "chromium",
+      "key": "pdp-nevera-mabe-394l__android-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__android-hoch__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__android-hoch__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "iPad hoch",
+      "size": "768×1024",
+      "engine": "webkit",
+      "key": "pdp-nevera-mabe-394l__ipad-hoch",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__ipad-hoch__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__ipad-hoch__diff.png"
+      },
+      "diff": 0.0020662943522135415
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "iPad quer",
+      "size": "1024×768",
+      "engine": "webkit",
+      "key": "pdp-nevera-mabe-394l__ipad-quer",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__ipad-quer__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__ipad-quer__diff.png"
+      },
+      "diff": 0.003931681315104167
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "Laptop",
+      "size": "1280×800",
+      "engine": "chromium",
+      "key": "pdp-nevera-mabe-394l__laptop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__laptop__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__laptop__diff.png"
+      },
+      "diff": 0
+    },
+    {
+      "page": "PDP Nevera Mabe 394L",
+      "url": "https://www.alkosto.com/nevera-mabe-no-frost-congelador-superior-394-litros/p/7704712454955",
+      "viewport": "Desktop",
+      "size": "1440×900",
+      "engine": "chromium",
+      "key": "pdp-nevera-mabe-394l__desktop",
+      "issues": [],
+      "shots": {
+        "top": "shots/pdp-nevera-mabe-394l__desktop__top.png",
+        "diff": "shots/pdp-nevera-mabe-394l__desktop__diff.png"
+      },
+      "diff": 0
+    }
+  ]
+}
